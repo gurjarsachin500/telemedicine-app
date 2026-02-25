@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gramin Health - Doctor Portal</title>
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+    
+    <script>
+        const ChartJS = window.Chart;
+    </script>
+
+    <style type="text/tailwindcss">
+        @layer theme {
+            :root {
+                --primary-color: #0f766e; /* Teal-700 for Doctors (more clinical) */
+                --secondary-color: #f97316;
+                --sidebar-width: 260px;
+            }
+        }
+        @layer components {
+            .btn { @apply px-3 py-2 rounded-md font-medium transition-colors; }
+            .btn-primary { @apply bg-[var(--primary-color)] text-white hover:opacity-90; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div id="root"></div>
+    <script type="text/babel" src="components/shared/Logo.js"></script>
+    <script type="text/babel" src="components/dashboard/Sidebar.js"></script>
+    <script type="text/babel" src="components/dashboard/StatCard.js"></script>
+    <script type="text/babel" src="components/dashboard/PatientQueue.js"></script>
+    <script type="text/babel" src="dashboard-app.js"></script>
+</body>
+</html>

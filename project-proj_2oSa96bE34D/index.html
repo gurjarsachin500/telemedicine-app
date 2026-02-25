@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gramin Health Connect - Rural Telemedicine</title>
+    <meta name="description" content="Bridging healthcare gaps in remote Indian villages with accessible telemedicine.">
+    <meta name="keywords" content="telemedicine, rural health, india, doctor, asha worker, healthcare app">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #16a34a; /* Green-600 */
+            --primary-dark: #15803d; /* Green-700 */
+            --secondary-color: #ea580c; /* Orange-600 */
+            --accent-color: #0284c7; /* Sky-600 */
+            --bg-color: #f8fafc;
+            --text-main: #1e293b;
+            --text-light: #64748b;
+        }
+    }
+
+    @layer base {
+        body {
+            @apply bg-[var(--bg-color)] text-[var(--text-main)] font-sans antialiased;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            @apply font-bold text-slate-900;
+        }
+    }
+
+    @layer components {
+        .btn {
+            @apply px-4 py-2 rounded-lg font-medium transition-colors duration-200 flex items-center justify-center gap-2;
+        }
+        .btn-primary {
+            @apply bg-[var(--primary-color)] text-white hover:bg-[var(--primary-dark)];
+        }
+        .btn-secondary {
+            @apply bg-[var(--secondary-color)] text-white hover:bg-orange-700;
+        }
+        .btn-outline {
+            @apply border-2 border-[var(--primary-color)] text-[var(--primary-color)] hover:bg-green-50;
+        }
+        .card {
+            @apply bg-white rounded-xl shadow-sm border border-slate-100 p-4;
+        }
+        .input-field {
+            @apply w-full px-4 py-2 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] focus:border-transparent;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <!-- Components -->
+    <script type="text/babel" src="components/shared/Logo.js"></script>
+    <script type="text/babel" src="components/landing/Navbar.js"></script>
+    <script type="text/babel" src="components/landing/Hero.js"></script>
+    <script type="text/babel" src="components/landing/Features.js"></script>
+    
+    <!-- Main App Entry -->
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
